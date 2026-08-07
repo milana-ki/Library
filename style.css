@@ -1,0 +1,100 @@
+body{
+    background-color: #E8D1A7;
+    font-family: 'Courier New', Courier, monospace;
+    color: #5C4A3D;
+    padding-bottom: 20px;
+}
+
+button{
+    padding: 5px;
+    border-radius: 15px;
+    background-color: #97744e;
+    font-family: 'Courier New', Courier, monospace;
+    color: #F7F3EE;
+    border: 2px solid #442D1C;
+}
+
+.library-container{
+    display: flex;
+    width: 100%;
+    
+}
+
+h1{
+    text-align: center;
+    padding: 20px;
+}
+
+.book-form-container{
+    background-color: #9D9167;
+    color:#F7F3EE;
+    flex:1;
+    border-radius: 15px;
+    height: 550px;
+    border: 2px solid #743014;
+
+}
+
+#book-form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 20px;
+    gap: 5px;
+   
+}
+
+input{
+    margin-bottom: 10px;
+    padding: 3px 10px;
+    outline: none;
+    border-radius: 15px;
+    border: 2px solid #743014;
+}
+
+.checkbox{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.book-list{
+    flex: 4;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    padding-left: 40px;
+    padding-right: 10px;
+    gap: 20px;
+    
+}
+
+.book{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #e9d9c9;
+    padding: 10px;
+    border-radius: 15px;
+    height: 300px;
+    border: 2px solid #743014;
+}
+
+.bookInfo{
+    flex:1;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.book p, .book h3{
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-all;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
